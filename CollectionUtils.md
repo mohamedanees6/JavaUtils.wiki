@@ -1,5 +1,3 @@
-# CollectionUtils
-
 * getFirstInList() 
 
 Returns the first element in the List,if present. Null otherwise. This method is null-safe.
